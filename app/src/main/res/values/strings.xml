@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TableCraft</string>
+    <string name="nav_tables">Tables</string>
+    <string name="nav_dodging">Dodging</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_mastery">Mastery</string>
+    <string name="hero_title">Master Tables 12–19</string>
+    <string name="hero_subtitle">Smart mental tricks, dodging drills, and memory games built to stick.</string>
+    <string name="flash_hide_on">Hide Answers</string>
+    <string name="flash_hide_off">Show Answers</string>
+    <string name="speak_table">Read Aloud</string>
+    <string name="stop_speaking">Stop Reading</string>
+    <string name="dodging_title">Dodging Exercises</string>
+    <string name="games_title">Memory Arcade</string>
+    <string name="mastery_title">Memory Lab</string>
+    <string name="start_exercise">Start Exercise</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_setup">Change Setup</string>
+</resources>

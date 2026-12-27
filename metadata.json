@@ -1,0 +1,6 @@
+{
+  "name": "TableCraft",
+  "description": "Learn and master multiplication tables from 12 to 19 with interactive lists, dodging exercises, spaced-repetition mastery tracking, and memory games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
